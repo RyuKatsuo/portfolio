@@ -9,7 +9,7 @@ export const portfolio = {
   location: "Based in Indonesia",
   availability: "Available for Opportunities",
 
-  cvUrl: "https://drive.google.com/drive/folders/1jWTzkJ3AhHqdoWlVRYV6o6l-5oBSNoFu?usp=sharing",
+  cvUrl: "https://drive.google.com/file/d/1y3BvUztAtfGyOpdwv3h-o2QkfTzz0xBf/view?usp=sharing",
   photoUrl: "/images/profile.webp",
 
   links: {
